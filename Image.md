@@ -21,6 +21,16 @@ Data is stored in an unsigned char buffer in row-order of a (WIDTH * HEIGHT * N)
 <img alt="Shows an illustrated sun in light color mode and a moon with stars in dark color mode." src="https://user-images.githubusercontent.com/16139930/171215394-31282ff2-4c9e-479f-9d59-b709cc91c287.png" width="550">
 </picture>
 
+
+To sum up, with `data` representing the image in c:
+```c
+unsigned char* data;
+```
+You should keep in mind this mapping:
+
+![Illustration picture and array](https://user-images.githubusercontent.com/14878561/171676687-ecf4ae5c-170e-4108-a199-a4c34d581dd8.png)
+
+
 You have to use predefined functions to read and write images. 
 ```c
 int read_image_data(const char *filename, unsigned char **data, int *width, int *height, int *nbChannels);
@@ -31,3 +41,8 @@ int write_image_data(const char *filename, unsigned char *data, int width, int h
 - width: image width
 - height: image height
 - nbChannels: N components of each pixel
+
+
+
+
+## pixelRGB structure (end Milestone 1: Tutorial)
