@@ -46,3 +46,28 @@ int write_image_data(const char *filename, unsigned char *data, int width, int h
 
 
 ## pixelRGB structure (end Milestone 1: Tutorial)
+
+
+We want a convenient solution to access pixels: it is easier to mention pixel at column X and row Y than the Nth pixel.
+For this, we advise you to create a structure `pixelRGB` that will contain all 3 component values:
+```c
+typedef struct _pixelRGB {
+  unsigned char R ;
+  unsigned char G ;
+  unsigned char B ;
+} pixelRGB ;
+```
+
+You can then use this structure to manipulate pixels.
+For instance, with this pseudo-code adapted from the image above (4 by 3 pixels, small image...), we have:
+```c
+pixelRGB* pixel1 = getPixel(0, 0); // top-left corner of the image
+pixelRGB* pixel2 = getPixel(3, 1); // last pixel on the second row
+```
+
+Note that `pixel1` and `pixel2` are pointers.
+They point at a structure that contains 3 `unsigned char`.
+Thus, if the structure coincides with the array (cf image below), the pointer points at the first component `R`, and the structure encompasses the `G` and `B` components too.
+
+![Picture2](https://user-images.githubusercontent.com/14878561/171679121-244cdfe5-53ea-4aca-a612-8dc1e61089f9.png)
+
