@@ -9,7 +9,7 @@ The first pixel pointed to is top-left-most in the image.
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/16139930/171210679-1f662b91-2963-4258-8088-f3242b540dee.png">
 <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/16139930/171420839-38593c04-012c-437e-93f3-52fe8e2f662c.png">
-<img alt="Shows an illustrated sun in light color mode and a moon with stars in dark color mode." src="https://user-images.githubusercontent.com/16139930/171210679-1f662b91-2963-4258-8088-f3242b540dee.png" width="550">
+<img alt="Image matrix" src="https://user-images.githubusercontent.com/16139930/171210679-1f662b91-2963-4258-8088-f3242b540dee.png" width="550">
 </picture>
 
 Data is stored in an unsigned char buffer in row-order of a (WIDTH * HEIGHT * N) size.
@@ -18,7 +18,7 @@ Data is stored in an unsigned char buffer in row-order of a (WIDTH * HEIGHT * N)
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/16139930/171215394-31282ff2-4c9e-479f-9d59-b709cc91c287.png">
 <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/16139930/171420795-ed17f434-4ce5-4341-b4e4-fb1a085c6f84.png">
-<img alt="Shows an illustrated sun in light color mode and a moon with stars in dark color mode." src="https://user-images.githubusercontent.com/16139930/171215394-31282ff2-4c9e-479f-9d59-b709cc91c287.png" width="550">
+<img alt="Data image buffer in c" src="https://user-images.githubusercontent.com/16139930/171215394-31282ff2-4c9e-479f-9d59-b709cc91c287.png" width="550">
 </picture>
 
 
@@ -28,7 +28,11 @@ unsigned char* data;
 ```
 You should keep in mind this mapping:
 
-![Illustration picture and array](https://user-images.githubusercontent.com/14878561/171676687-ecf4ae5c-170e-4108-a199-a4c34d581dd8.png)
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/16139930/171806987-0b8bc33e-f711-4d4e-9e82-f538c4358e9e.png">
+<source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/14878561/171676687-ecf4ae5c-170e-4108-a199-a4c34d581dd8.png">
+<img alt="Illustration picture and array" src="https://user-images.githubusercontent.com/16139930/171215394-31282ff2-4c9e-479f-9d59-b709cc91c287.png" width="800">
+</picture>
 
 
 You have to use predefined functions to read and write images. 
