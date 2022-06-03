@@ -133,3 +133,4 @@ Replace `helloworld` by the implemented command you want to test.
 </tr>
 </table>
 
+Click on run <img src="https://user-images.githubusercontent.com/16139930/171848700-2aac9025-b665-44c9-b9ec-fa9e139231c9.PNG" height="15">.<br>
