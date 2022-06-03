@@ -28,11 +28,8 @@ unsigned char* data;
 ```
 You should keep in mind this mapping:
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/16139930/171806987-0b8bc33e-f711-4d4e-9e82-f538c4358e9e.png">
-<source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/14878561/171676687-ecf4ae5c-170e-4108-a199-a4c34d581dd8.png">
-<img alt="Illustration picture and array" src="https://user-images.githubusercontent.com/16139930/171215394-31282ff2-4c9e-479f-9d59-b709cc91c287.png" width="800">
-</picture>
+
+![Picture1](https://user-images.githubusercontent.com/14878561/171814003-f7a724ff-9b72-4bc0-8603-cefcfd4eab18.png)
 
 
 You have to use predefined functions to read and write images. 
@@ -66,7 +63,7 @@ You can then use this structure to manipulate pixels.
 For instance, with this pseudo-code adapted from the image above (4 by 3 pixels, small image...), we have:
 ```c
 pixelRGB* pixel1 = getPixel(0, 0); // top-left corner of the image
-pixelRGB* pixel2 = getPixel(3, 1); // last pixel on the second row
+pixelRGB* pixel2 = getPixel(2, 1); // last pixel on the second row
 ```
 
 Note that `pixel1` and `pixel2` are pointers.
