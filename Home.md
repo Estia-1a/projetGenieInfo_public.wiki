@@ -29,3 +29,21 @@ If you think our version is having a problem, do not hesitate to [open an issue]
 
 **Important** If you find a bug or problem in our version of the program, your grade will positively reflect that! 
 Open issues to keep track of your contributions.
+
+
+
+# Freud - an image analyst
+
+You program will consist in a utility tool to perform various actions on image files (e.g., rotate, crop, scale, re-color, etc).
+We set up milestones and issues with progressive difficulty.
+Your task is to implement the features described in each issues.
+
+**Extra**
+
+If you made enough progress and want to implement features not proposed in our list, do not hesitate to [propose an issue](https://github.com/Estia-1a/projetGenieInfo_public/issues) in this public repository.
+You should clearly explain what the feature is about, and the algorithm it should use (include online references if necessary).
+We will then:
+* Validate or invalidate the request (based on complexity, etc)
+* Let you implement the feature
+* Implement our own version for automatic evaluation
+* Include the feature in future version of this course and credit your team
