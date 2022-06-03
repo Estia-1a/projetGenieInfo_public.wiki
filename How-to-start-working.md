@@ -54,7 +54,7 @@ dimension
 ## 2. Features
 
 You have to begin with Tutorial issues (see [tutorial issues](https://github.com/Estia-1a/projetGenieInfo_template/issues?q=is%3Aissue+is%3Aopen+label%3Atutorial)), then Statistics issues (see [statistics issues](https://github.com/Estia-1a/projetGenieInfo_template/issues?q=is%3Aissue+is%3Aopen+label%3Astatistics)). 
-Implementing these issues is the minimum work to get the minimum grade. <br>
+Implementing these issues is the minimum work to get the minimum grade (see [Evaluation - Final Evaluation](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Evaluation#final-evaluation). <br>
 Please refer to the [wiki](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Image) for writing/reading images relative question.
 
 ### 2.1 Test your features
@@ -63,6 +63,13 @@ You may want to launch your project to test your implemented features. In order 
 Before launching don't forget to build <img src="https://user-images.githubusercontent.com/16139930/171845028-1613160b-2bbe-4197-bd88-a4c72b283cd1.PNG" height="15"> and install <img src="https://user-images.githubusercontent.com/16139930/171845060-d31bf23a-993a-4250-8228-515d4961b77d.PNG" height="15"> your project ([here](https://github.com/Estia-1a/projetGenieInfo_template/blob/main/Readme.md#4-install) for more details).
 
 #### 2.1.1 Launch in command line
+
+Open VS Code integrated terminal. Type the command: 
+```bash
+./freud.exe --debug -f <input file name> -c <command name>
+```
+Replace `<input file name>` by the path of input image. Example: ./images/input/image.jpeg <br>
+Replace `<command name>`by the name of the implemented command you want to test. Example: helloworld
 
 <img src="https://user-images.githubusercontent.com/16139930/171844641-e61dbf3e-a505-487c-b925-108705bf827a.PNG" width="600">
 <img src="https://user-images.githubusercontent.com/16139930/171844700-8d5a3389-b7f0-4c5d-8fa1-82f5a265983b.PNG" width="600">
