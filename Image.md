@@ -73,5 +73,9 @@ Note that `pixel1` and `pixel2` are pointers.
 They point at a structure that contains 3 `unsigned char`.
 Thus, if the structure coincides with the array (cf image below), the pointer points at the first component `R`, and the structure encompasses the `G` and `B` components too.
 
-![Picture2](https://user-images.githubusercontent.com/14878561/171679121-244cdfe5-53ea-4aca-a612-8dc1e61089f9.png)
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/16139930/171808441-f2438b4f-dfa2-4b5e-90f5-5b17e2ea0e45.png">
+<source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/16139930/171808460-c53d1c95-2018-4e7f-91e8-ce3146315b53.png">
+<img alt="Illustration position of pixels" src="https://user-images.githubusercontent.com/16139930/171808460-c53d1c95-2018-4e7f-91e8-ce3146315b53.png" width="800">
+</picture>
 
