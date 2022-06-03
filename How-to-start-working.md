@@ -1,6 +1,6 @@
-## 5 Let's start working
+# Let's start working
 
-### Helloworld example
+## 1. Helloworld example
 
 The following example is given in `main.c`. 
 ```c
@@ -51,8 +51,10 @@ helloworld
 dimension
 ```
 
-### Features
+## 2. Features
 
 You have to begin with Tutorial issues (see [tutorial issues](https://github.com/Estia-1a/projetGenieInfo_template/issues?q=is%3Aissue+is%3Aopen+label%3Atutorial)), then Statistics issues (see [statistics issues](https://github.com/Estia-1a/projetGenieInfo_template/issues?q=is%3Aissue+is%3Aopen+label%3Astatistics)). 
 Implementing these issues is the minimum work to get the minimum grade. <br>
 Please refer to the [wiki](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Image) for writing/reading images relative question.
+
+### 2.1 Test your features
