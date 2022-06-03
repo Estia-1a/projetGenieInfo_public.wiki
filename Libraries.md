@@ -50,4 +50,18 @@ write_image_data(output_image_name, new_data, new_w, new_h);
 With correctly declared and populated variables.
 
 
+### Free memory
+```c
+/**
+ * Frees stbi-related buffers and resources
+ * @param[in] data The buffer allocated by readImageData buffer to be freed
+ */
+void free_image_data(unsigned char *data);
+```
+When programming with the `c` language, you **have to** be careful to memory allocation.
+Dealing with images obviously implies memory usage.
+You should use the `free_image_data` function whenever you want to discard a variable containing image data (`unsigned char*`)
+
+
+
 # getopt library
