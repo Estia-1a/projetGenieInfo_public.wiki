@@ -54,7 +54,7 @@ dimension
 ## 2. Features
 
 You have to begin with Tutorial issues (see [tutorial issues](https://github.com/Estia-1a/projetGenieInfo_template/issues?q=is%3Aissue+is%3Aopen+label%3Atutorial)), then Statistics issues (see [statistics issues](https://github.com/Estia-1a/projetGenieInfo_template/issues?q=is%3Aissue+is%3Aopen+label%3Astatistics)). 
-Implementing these issues is the minimum work to get the minimum grade (see [Evaluation - Final Evaluation](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Evaluation#final-evaluation). <br>
+Implementing these issues is the minimum work to get the minimum grade (see [Evaluation - Final Evaluation](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Evaluation#final-evaluation)). <br>
 Please refer to the [wiki](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Image) for writing/reading images relative question.
 
 ### 2.1 Test your features
@@ -76,3 +76,60 @@ Replace `<command name>`by the name of the implemented command you want to test.
 
 
 #### 2.1.2 Launch with VS Code UI
+
+Open `.vscode/settings.json`. <br>
+Replace `images/input/image.jpeg` by the path of the input image you want.<br>
+Replace `helloworld` by the implemented command you want to test. 
+
+<table>
+<tr>
+<td> Before </td> <td> After </td>
+</tr>
+<tr>
+<td>
+
+```json 
+{
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "cmake.debugConfig": {
+        "args": [
+            "--debug",
+            "-f",
+            "images/input/image.jpeg",
+            "-c",
+            "helloworld"
+        ],
+        "cwd": "${workspaceFolder}"
+    },
+    "files.associations": {
+        "unistd.h": "c"
+    },
+} 
+``` 
+
+</td>
+<td>
+
+```json 
+{
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "cmake.debugConfig": {
+        "args": [
+            "--debug",
+            "-f",
+            "images/input/another_image.bmp",
+            "-c",
+            "dimension"
+        ],
+        "cwd": "${workspaceFolder}"
+    },
+    "files.associations": {
+        "unistd.h": "c"
+    },
+}
+```
+
+</td>
+</tr>
+</table>
+
