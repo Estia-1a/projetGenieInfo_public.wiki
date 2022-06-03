@@ -58,3 +58,14 @@ Implementing these issues is the minimum work to get the minimum grade. <br>
 Please refer to the [wiki](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Image) for writing/reading images relative question.
 
 ### 2.1 Test your features
+
+You may want to launch your project to test your implemented features. In order to do this, you have two options.<br>
+Before launching don't forget to build <img src="https://user-images.githubusercontent.com/16139930/171845028-1613160b-2bbe-4197-bd88-a4c72b283cd1.PNG" height="15"> and install <img src="https://user-images.githubusercontent.com/16139930/171845060-d31bf23a-993a-4250-8228-515d4961b77d.PNG" height="15"> your project ([here](https://github.com/Estia-1a/projetGenieInfo_template/blob/main/Readme.md#4-install) for more details).
+
+#### 2.1.1 Launch in command line
+
+<img src="https://user-images.githubusercontent.com/16139930/171844641-e61dbf3e-a505-487c-b925-108705bf827a.PNG" width="600">
+<img src="https://user-images.githubusercontent.com/16139930/171844700-8d5a3389-b7f0-4c5d-8fa1-82f5a265983b.PNG" width="600">
+
+
+#### 2.1.2 Launch with VS Code UI
