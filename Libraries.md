@@ -28,5 +28,26 @@ With correctly declared variables `the_file_name`, `data`, `w`, `h`, and `n`.
 
 
 
+### Write an image file
+
+```c
+/**
+ * Writes into a png image file
+ * @param[in] filename Name of the file to be written into
+ * @param[in] data Reference to the pixel array to be written
+ * @param[in] width Width of the image
+ * @param[in] height Height of the image
+ * @return 0 on failure and non-0 on success.
+ */
+int write_image_data(const char *filename, unsigned char *data, int width, int height);
+```
+
+This function is similar to the `read_image_data` function.
+Just use the `filename` (e.g., `"./images/output/my_new_image_name.jpg`) and its pixels (`data`):
+```c
+write_image_data(output_image_name, new_data, new_w, new_h);
+```
+With correctly declared and populated variables.
+
 
 # getopt library
