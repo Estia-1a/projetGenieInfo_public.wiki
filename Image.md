@@ -28,9 +28,11 @@ unsigned char* data;
 ```
 You should keep in mind this mapping:
 
-
-![Picture1](https://user-images.githubusercontent.com/14878561/171814003-f7a724ff-9b72-4bc0-8603-cefcfd4eab18.png)
-
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/16139930/171817568-34e16ef4-5026-461d-8e45-7f21aeb16341.png">
+<source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/14878561/171814003-f7a724ff-9b72-4bc0-8603-cefcfd4eab18.png">
+<img alt="Recap pixels in buffer" src="https://user-images.githubusercontent.com/14878561/171814003-f7a724ff-9b72-4bc0-8603-cefcfd4eab18.png" width="800">
+</picture>
 
 You have to use predefined functions to read and write images. 
 ```c
