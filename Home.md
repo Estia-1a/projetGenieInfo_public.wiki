@@ -2,9 +2,9 @@ Welcome to the projetGenieInfo_public wiki!
 This is where you will find documentation relative to your project (e.g., explanation of how an image file is used in your program).
 
 # Educational Goals of the Class
-* To start and manage a software development project following some Agile project management principles
-  * Organize to be developed
-  * Set up to reach  
+* To start and manage a software development project:
+  * Organize features to be developed
+  * Set up milestones to reach  
   * Test your code
 * To use libraries
 * To use a version control system
