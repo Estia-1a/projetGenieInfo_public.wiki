@@ -40,7 +40,7 @@ Your task is to implement the features described in each issues.
 
 **Extra**
 
-If you made enough progress and want to implement features not proposed in our list, do not hesitate to [propose an issue](https://github.com/Estia-1a/projetGenieInfo_public/issues) in this public repository.
+If you made enough progress and want to implement features not proposed in our list, do not hesitate to [propose an issue](https://github.com/Estia-1a/projetGenieInfo_public/issues) in this public repository and assign the `feature_proposal` label.
 You should clearly explain what the feature is about, and the algorithm it should use (include online references if necessary).
 We will then:
 * Validate or invalidate the request (based on complexity, etc)
