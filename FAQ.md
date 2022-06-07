@@ -31,7 +31,7 @@ Sometimes cmake is not up to date, you can lower it version to 3.15 or 3.12
 ### Minimum Version of MinGW
 - Check that you have downloaded MinGW : C:\MinGW\bin
    - If this folder does not exist: download https://nuwen.net/files/mingw/mingw-18.0.exe
-   - Otherwise, modify your Path environment variable to add C:\MinGW\bin if it is not already present
+   - Modify your Path environment variables to add C:\MinGW\bin if it is not already present
 
 ### Libraries installation path 
 - Check that you have correctly installed the estia-image and getopt libraries.
