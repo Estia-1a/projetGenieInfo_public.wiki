@@ -1,4 +1,16 @@
 # Let's start working
+## 0. Preparation 
+### Create a Project in your repository on github.com
+
+From the github page of your project, click on the menu Projects. Projects are boards ( like trello or planner ) to organize your team task. 
+
+- [ ] Create a new project 
+  - Call it project management
+  - Set a description : Project board for the pandora project
+  - Set it to : Automatic Kanban
+
+In the background, a special task for the project has been created :  it will create issues (it may take some times). Each issue is related to a task you have to do in this project. 
+
 
 ## 1. Helloworld example
 
