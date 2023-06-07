@@ -26,9 +26,11 @@ Every day at 2am the code on the `main` branch on Github will be automatically e
 ## Passing Grade requirement 
 
 * At least 3 milestones must be validated (with at least 80% tests successful)
+* Having contributed at least 10% of the commits of your team
+* Being Present at all classes
 * No Plagiarism should be detected by the Anti-Plagiarism software
 
 ## Some Advices  
 
 * Make sure the code on main run 
-* Do not ever copy/paste code from the internet nor from your friends. This project is a academic class project, in which you should learn to code. 
+* Do not ever copy/paste code from the internet nor from your friends nor from AI assistant tool. This project is **a academic** class project, in which you should learn to code. 
