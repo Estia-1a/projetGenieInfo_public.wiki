@@ -33,4 +33,4 @@ Every day at 2am the code on the `main` branch on Github will be automatically e
 ## Some Advices  
 
 * Make sure the code on main run 
-* Do not ever copy/paste code from the internet nor from your friends nor from AI assistant tool. This project is **a academic** class project, in which you should learn to code. 
+* Do not ever copy/paste code from the internet nor from your friends nor from AI assistant tool. This project is **an academic** class project, in which you should learn to code. 
