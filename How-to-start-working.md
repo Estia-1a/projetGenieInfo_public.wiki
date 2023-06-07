@@ -4,12 +4,11 @@ To start working on the project, you will need to
 0. Identify your team and team member (Individually)
 1. Register (Individually)
 2. Join your team (Individually)
-3. Import the issues  (As a group)
 4. clone the repository on your machine (Individually)
 5. Install the image library and the get-opt library (Individually)
 6. Compile the sample code (Individually)
 
-## 0. Team Creation, Student registration and Repository Creation on github
+## 0. Team Creation, Student registration and Repository Creation on github and initial configuration
 
 - Teams have been created for you. Go to moodle to know your team.  
 - Gather up, one member will create the team on classroom, the other will join
@@ -17,17 +16,6 @@ To start working on the project, you will need to
 - Create or Join the team 
 
 - the repository will be created automatically for you.
-
-## 1. Preparation 
-### Import the features to be implemented
-
-From the github page of your project, click on the menu Actions. Then on the left navigation select "Import issues from template". Finally click on the right on the button run workflow, and run the workflow on the main branch. 
-
-<img width="1475" alt="Screen Shot 2023-06-07 at 10 39 28" src="https://github.com/Estia-1a/projetGenieInfo_public/assets/5263585/edd26d4c-af10-4d8c-8e2d-1ff811e0c6b3">
-
-This will create issues (it may take some times). Each issue is related to a task you have to do in this project. 
-
-## 2. Clone the project and configure your system 
 
 You can clone the project using the git client of your choice (smartgit, git extension in vscode ... )
 
@@ -48,6 +36,15 @@ You can clone the project using the git client of your choice (smartgit, git ext
 >     - getopt.h
 >   - lib
 >     - libgetopt.a
+
+## 1. Importing the features to be implemented
+
+From the github page of your project, click on the menu Actions. Then on the left navigation select "Import issues from template". Finally click on the right on the button run workflow, and run the workflow on the main branch. 
+
+<img width="1475" alt="Screen Shot 2023-06-07 at 10 39 28" src="https://github.com/Estia-1a/projetGenieInfo_public/assets/5263585/edd26d4c-af10-4d8c-8e2d-1ff811e0c6b3">
+
+This will create issues (it may take some times). Each issue is related to a task you have to do in this project. 
+
 
 ## 2. Helloworld example
 
