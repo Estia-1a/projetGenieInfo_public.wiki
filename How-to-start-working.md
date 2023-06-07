@@ -1,18 +1,55 @@
 # Let's start working
-## 0. Preparation 
-### Create a Project in your repository on github.com
 
-From the github page of your project, click on the menu Projects. Projects are boards ( like trello or planner ) to organize your team task. 
+To start working on the project, you will need to 
+0. Identify your team and team member (Individually)
+1. Register (Individually)
+2. Join your team (Individually)
+3. Import the issues  (As a group)
+4. clone the repository on your machine (Individually)
+5. Install the image library and the get-opt library (Individually)
+6. Compile the sample code (Individually)
 
-- [ ] Create a new project 
-  - Call it project management
-  - Set a description : Project board for the pandora project
-  - Set it to : Automatic Kanban
+## 0. Team Creation, Student registration and Repository Creation on github
 
-In the background, a special task for the project has been created :  it will create issues (it may take some times). Each issue is related to a task you have to do in this project. 
+- Teams have been created for you. Go to moodle to know your team.  
+- Gather up, one member will create the team on classroom, the other will join
+- Follow the registration link to link your github handle and your estia address (without that no grade for you)
+- Create or Join the team 
 
+- the repository will be created automatically for you.
 
-## 1. Helloworld example
+## 1. Preparation 
+### Import the features to be implemented
+
+From the github page of your project, click on the menu Actions. Then on the left navigation select "Import issues from template". Finally click on the right on the button run workflow, and run the workflow on the main branch. 
+
+<img width="1475" alt="Screen Shot 2023-06-07 at 10 39 28" src="https://github.com/Estia-1a/projetGenieInfo_public/assets/5263585/edd26d4c-af10-4d8c-8e2d-1ff811e0c6b3">
+
+This will create issues (it may take some times). Each issue is related to a task you have to do in this project. 
+
+## 2. Clone the project and configure your system 
+
+You can clone the project using the git client of your choice (smartgit, git extension in vscode ... )
+
+- Clone the project in a folder that contains no accents nor space in the path. 
+
+- Open it with VS Code, install the recommended extensions 
+- Select a kit (ctrl+shift+p > "select a kit" ) 
+- Download the image and get-opt [libraries](https://github.com/Estia-1a/projetGenieInfo_public/releases/tag/v2.0.1) select the one that match your kit (probably MinGW32 or MinGW64), unzip the content of the libraries in your project 
+>
+> - src
+> - estia-image
+>   - include
+>     - estia-image.h
+>   - lib
+>     - libestia-image.a
+> - getopt
+>   - include
+>     - getopt.h
+>   - lib
+>     - libgetopt.a
+
+## 2. Helloworld example
 
 The following example is given in `main.c`. 
 ```c
