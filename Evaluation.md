@@ -19,7 +19,7 @@ Every day at 2am the code on the `main` branch on Github will be automatically e
 
 # Final Evaluation
 
-* On June 26th at 23:55 all student repositories will be archived automatically. 
+* On June 23th at 23:55 all student repositories will be archived automatically. 
 * Similar tests than the daily tests will be run on each repository on the `main` branch 
 * Anti-Plagiarism will be run on all source code
 
