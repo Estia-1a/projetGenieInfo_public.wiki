@@ -7,6 +7,7 @@ To start working on the project, you will need to
 4. clone the repository on your machine (Individually)
 5. Install the image library and the get-opt library (Individually)
 6. Compile the sample code (Individually)
+7. One student from the group copy the features to be implemented (group)
 
 ## 0. Team Creation, Student registration and Repository Creation on github and initial configuration
 
@@ -39,7 +40,7 @@ You can clone the project using the git client of your choice (smartgit, git ext
 
 ## 1. Importing the features to be implemented
 
-From the github page of your project, click on the menu Actions. Then on the left navigation select "Import issues from template". Finally click on the right on the button run workflow, and run the workflow on the main branch. 
+From the github page of your project, one member of the team click on the menu Actions. Then on the left navigation select "Import issues from template". Finally click on the right on the button run workflow, and run the workflow on the main branch. 
 
 <img width="1475" alt="Screen Shot 2023-06-07 at 10 39 28" src="https://github.com/Estia-1a/projetGenieInfo_public/assets/5263585/edd26d4c-af10-4d8c-8e2d-1ff811e0c6b3">
 
