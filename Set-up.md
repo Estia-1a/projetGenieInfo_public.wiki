@@ -84,6 +84,22 @@ WARNING: No accents in your folder names! Otherwise, your project will not compi
 - Unzip the file
 - Move the `getopt/` folder in your project (near `src/` and `estia-image/`)
 
+the final structure should look exactly like that
+>
+> - .github
+> - .vscode
+> - estia-image
+>   - include
+>     - estia-image.h
+>   - lib
+>     - libestia-image.a
+> - getopt
+>   - include
+>     - getopt.h
+>   - lib
+>     - libgetopt.a
+> - images
+> - src
 
 ## 4 Install
 To install project you can either:
@@ -114,9 +130,15 @@ To install project you can either:
 
 <img src="https://user-images.githubusercontent.com/16139930/168266156-eaed4cd2-0fe7-4bed-81d6-afd3b7485dee.png" width="500px" />
 
----
+## 5. Importing the features to be implemented
 
-## 5 Let's start working
+From the github page of your project, one member of the team click on the menu Actions. Then on the left navigation select "Import issues from template". Finally click on the right on the button run workflow, and run the workflow on the main branch. 
+
+<img width="1475" alt="Screen Shot 2023-06-07 at 10 39 28" src="https://github.com/Estia-1a/projetGenieInfo_public/assets/5263585/edd26d4c-af10-4d8c-8e2d-1ff811e0c6b3">
+
+This will create issues (it may take some times). Each issue is related to a task you have to do in this project. 
+
+## 6 Let's start working
 
 Now, refer to the [wiki](https://github.com/Estia-1a/projetGenieInfo_public/wiki/How-to-start-working) to start working !
 
