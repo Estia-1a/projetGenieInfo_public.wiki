@@ -16,6 +16,11 @@ In this class you will learn:
 
 
 # Evaluation
+The evaluation is two parts : 
+ - 8/20 on the project
+ - 12/20 table QCM and Code production on moodle with safe exam browser. 
+
+## Project evaluation 
 You will be automatically evaluated based on how many functionalities you developed (issues) and how many milestones you managed to complete.
 Fairly simple: To get a passing grade (E), you need to complete at least the 2 first milestones. 
 The more milestones you complete after that, the better your grade.
