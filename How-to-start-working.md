@@ -24,7 +24,7 @@ You can clone the project using the git client of your choice (smartgit, git ext
 
 - Open it with VS Code, install the recommended extensions 
 - Select a kit (ctrl+shift+p > "select a kit" ) 
-- Download the image and get-opt [libraries](https://github.com/Estia-1a/projetGenieInfo_public/releases/tag/v2.0.1) select the one that match your kit (probably MinGW32 or MinGW64), unzip the content of the libraries in your project 
+- Download the image and get-opt [libraries](https://github.com/Estia-1a/projetGenieInfo_public/releases/tag/v2.0.1) select the one that match your kit (MinGW64), unzip the content of the libraries in your project 
 >
 > - src
 > - estia-image
