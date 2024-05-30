@@ -101,6 +101,17 @@ the final structure should look exactly like that
 > - images
 > - src
 
+### Check your configuration 
+
+- Set up a bash terminal : 
+   - Ctrl + shift + p 
+   - ```>Select Default Shell`` 
+   - Select Git bash  
+- Run the test task : 
+   - Ctrl + Shift + P 
+   - ```>Tasks: Run Task`` 
+   - ``Estia: Validate your installation```
+
 ## 4 Install
 To install project you can either:
 - use VS Code terminal and follow [Install in VS Code command line](#3-1-install-in-vs-code-command-line), or
