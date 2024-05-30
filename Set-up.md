@@ -123,7 +123,7 @@ To install project you can either:
 - cmake -B build
 - cmake --build build
 - cmake --install build
-- ./freud.exe -f images/input/image.jpeg -c helloworld
+- freud.exe -f images/input/image.jpeg -c helloworld
 
 ## 4-2 Install with VS Code CMAKE extension interface
 - If it doesn't start automatically: Open command palette (CTRL + SHIFT + P) and type CMake and choose : "CMake: Configure"
