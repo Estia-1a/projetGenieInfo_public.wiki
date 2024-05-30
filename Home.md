@@ -44,14 +44,17 @@ Open issues to keep track of your contributions.
 
 The idea of the project is to produce C programming, not practice C plagiarism from other sources. Before the final evaluation, all code will be run through plagiarism detection. The tool identifies when two pieces of code are similar. The tool doesn't care about the names you select for variables, code indentation, spacing, etc. It operates at a higher level of abstraction. The tool is excellent at its job. 
 
-All code will have some degree of similarity (same function signatures for example). Still, at your coding experience level, the actual cod variability is extremely high (because you are learning). 
+All code will have some degree of similarity (same function signatures for example). Still, at your coding experience level, the actual code variability is extremely high (because you are learning). Low variability across long or repeated pieces of code is thus increasingly unlikely, unless you share code or source. You have no control over what the AI is producing. Maybe it will give the same exact code to two teams; you'll might get flagged for plagiarism. 
 
-I (Dimitri Masson) don't care* why or how the code ends up being similar, if two pieces of code are identical I'll rule there was plagiarism. I don't care, that you worked in the same room as some other friends from another group, asked for help, showed your code to someone else to help them, or used an AI to produce the code. **At best I'll scale the grade according to uniqueness, at worst I'll fail all teams involved in similar code without asking questions. **
+I (Dimitri Masson) don't care* why or how the code ends up being similar, if two pieces of code are identical I'll rule there was plagiarism. I don't care, that you worked in the same room as some other friends from another group, asked for help, showed your code to someone else to help them, or used an AI to produce the code. 
+**At best I'll scale the grade according to uniqueness, at worst I'll fail all teams involved in similar code without asking questions. **
 
 So the advice is the following : 
 - Never copy-paste something. 
 - Never show your code to anyone outside your team. 
 - Ask for explanations not for code (what is the idea to solve a problem, not the solution)
+
+if you ask an AI for help, ask for a similar situation, explaining the concepts, going step by step to help you. Then produce the code yourself. 
 
 # Freud - an image analyst
 
