@@ -11,6 +11,7 @@
 ### 1-1 Install required extensions
 - Go to "Extensions" view (CTRL + Shift + X)
 - Use search bar to find and install GitHub Pull Requests and Issues
+
  <img src="https://user-images.githubusercontent.com/16139930/168248657-8267ab92-1e1e-4642-9406-2f02fcc6a6ec.PNG" width="500px"/>
 - Use search bar to find and install CMake and CMake tool support for VS Code
 
@@ -80,7 +81,7 @@ WARNING: No accents in your folder names! Otherwise, your project will not compi
 - Move the `estia-image/` folder in your project (near `src/`)
 
 **getopt**
-- Download the `getopt` zip file correponding to your setup (e.g., VS Code, Windows 10, with mingw 32 bits: [getopt-v2.0.1-win10-mingw64](https://github.com/Estia-1a/projetGenieInfo_public/releases/download/v2.0.1/getopt-v2.0.1-win10-mingw64.zip))
+- Download the `getopt` zip file correponding to your setup (e.g., VS Code, Windows 10, with mingw 64 bits: [getopt-v2.0.1-win10-mingw64](https://github.com/Estia-1a/projetGenieInfo_public/releases/download/v2.0.1/getopt-v2.0.1-win10-mingw64.zip))
 - Unzip the file
 - Move the `getopt/` folder in your project (near `src/` and `estia-image/`)
 
@@ -121,7 +122,7 @@ To install project you can either:
 - cmake -B build
 - cmake --build build
 - cmake --install build
-- freud.exe -f images/input/image.jpeg -c helloworld
+- ./freud.exe -f images/input/image.jpeg -c helloworld
 
 ## 4-2 Install with VS Code CMAKE extension interface
 - If it doesn't start automatically: Open command palette (CTRL + SHIFT + P) and type CMake and choose : "CMake: Configure"
