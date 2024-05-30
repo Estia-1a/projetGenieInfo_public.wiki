@@ -40,7 +40,18 @@ If you think our version is having a problem, do not hesitate to [open an issue]
 **Important** If you find a bug or problem in our version of the program, your grade will positively reflect that! 
 Open issues to keep track of your contributions.
 
+### Plagiarism and GPT (ChatGPT, Copilot, Gemini)
 
+The idea of the project is to produce C programming, not practice C plagiarism from other sources. Before the final evaluation, all code will be run through plagiarism detection. The tool identifies when two pieces of code are similar. The tool doesn't care about the names you select for variables, code indentation, spacing, etc. It operates at a higher level of abstraction. The tool is excellent at its job. 
+
+All code will have some degree of similarity (same function signatures for example). Still, at your coding experience level, the actual cod variability is extremely high (because you are learning). 
+
+I (Dimitri Masson) don't care* why or how the code ends up being similar, if two pieces of code are identical I'll rule there was plagiarism. I don't care, that you worked in the same room as some other friends from another group, asked for help, showed your code to someone else to help them, or used an AI to produce the code. **At best I'll scale the grade according to uniqueness, at worst I'll fail all teams involved in similar code without asking questions. **
+
+So the advice is the following : 
+- Never copy-paste something. 
+- Never show your code to anyone outside your team. 
+- Ask for explanations not for code (what is the idea to solve a problem, not the solution)
 
 # Freud - an image analyst
 
