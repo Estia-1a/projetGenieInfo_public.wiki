@@ -2,6 +2,7 @@ Welcome to the projetGenieInfo_public wiki!
 This is where you will find documentation relative to your project (e.g., explanation of how an image file is used in your program).
 
 if you are looking to [Set up the project](https://github.com/Estia-1a/projetGenieInfo_public/wiki/Set-up)
+
 if you are looking to [start your project](https://github.com/Estia-1a/projetGenieInfo_public/wiki/How-to-start-working)
 
 # Educational Goals of the Class
