@@ -13,6 +13,7 @@
 - Use search bar to find and install GitHub Pull Requests and Issues
 
  <img src="https://user-images.githubusercontent.com/16139930/168248657-8267ab92-1e1e-4642-9406-2f02fcc6a6ec.PNG" width="500px"/>
+
 - Use search bar to find and install CMake and CMake tool support for VS Code
 
 <img src="https://user-images.githubusercontent.com/16139930/168254129-b86fe4e7-2c5f-4700-a503-41de653d0199.PNG" width="400px" />  <img src="https://user-images.githubusercontent.com/16139930/168254203-dff13fb0-8b27-45ba-889c-482826f0ae47.PNG" width="400px" />
