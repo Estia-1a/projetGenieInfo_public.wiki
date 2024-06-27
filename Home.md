@@ -24,8 +24,8 @@ The evaluation is two parts :
 
 ## Project evaluation 
 You will be automatically evaluated based on how many functionalities you developed (issues) and how many milestones you managed to complete.
-Fairly simple: To get a passing grade (E), you need to complete at least the 2 first milestones. 
-The more milestones you complete after that, the better your grade.
+Fairly simple: To get a passing grade (E), you need to complete at least the 2 first milestones (statistiques, colors)
+The more features you complete after that, the better your grade.
 
 You can check by yourself how many tests your program passed or failed every day based on your current `main` branch on GitHub.
 A Continuous Integration is set up in your git repository. 
