@@ -145,7 +145,11 @@ To install project you can either:
 
 ## 5. Importing the features to be implemented
 
-From the github page of your project, one member of the team click on the menu Actions. Then on the left navigation select "Import issues from template". Finally click on the right on the button run workflow, and run the workflow on the main branch. 
+
+Github has a set of workflows that can run onto your repository to automatically administrate your repository (validate the code, create or manage issues... ). Unfortunately classroom does not enable them by default. 
+One member of the team should edit the file .github/workflows/create-issues.yml. Remove the "X" in the first line ```name: Import issues from Template X```, then commit and push the change. 
+
+Once done you should be able to go to the Actions tab on your github repository and run the action **Import issues from Template**
 
 <img width="1475" alt="Screen Shot 2023-06-07 at 10 39 28" src="https://github.com/Estia-1a/projetGenieInfo_public/assets/5263585/edd26d4c-af10-4d8c-8e2d-1ff811e0c6b3">
 
