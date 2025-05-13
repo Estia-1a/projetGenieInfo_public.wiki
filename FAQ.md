@@ -47,5 +47,14 @@ The structure and names of the folders should be exactly as follows:
       - getopt.h
    - lib
       - libgetopt.a
+# I have trouble with Git and The project 
+
+## Authenticate with git : 
+
+If you are having an issue with git not being authorized with GitHub, you can force git to open a browser to set up the authentification  
+```bash
+git config --global credential.useHttpPath true
+```
+
 
 
