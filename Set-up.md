@@ -76,7 +76,7 @@ WARNING: No accents in your folder names! Otherwise, your project will not compi
 
 The project use two libraries : estia-image to handle reading and writing image files, and getopt to handle the command line arguments. Both of those library must be copied into your project folder. You need to get the binaries appropriate to your architecture. 
 
-1. Identify your target architecture : in the a terminal type ```gcc -v``` and read what is ```TARGET```. it should read something ending in ming32 or mingw64. 
+1. ~Identify your target architecture : in the a terminal type ```gcc -v``` and read what is ```TARGET```. it should read something ending in mingw32 or mingw64.~ **EDIT 2025, on most machine it seems that the compiler require the mingw64 architecture for the libraries. **
 2, Go to the release https://github.com/Estia-1a/projetGenieInfo_public/releases and select v2.0.1( then:
 
 
@@ -126,14 +126,26 @@ To install project you can either:
 - use VS Code CMAKE extension interface and follow [Install with VS Code CMAKE extension interface](#3-2-install-with-vs-code-cmake-extension-interface)
 
 ## 4-1 Install in VS Code command line
-- cmake -B build
-- cmake --build build
-- cmake --install build
-- freud.exe -f images/input/image.jpeg -c helloworld
+
+1. The command line version is usually nicer because the output has colors for errors and warnings. For that you need to set your terminal as ```git bash````  ( open the command palette (Ctrl+Shift+p) and type ```>Terminal: Select default profile```, select ```git bash```)  
+
+2. Open a new terminal from the menu and type the following command to configure cmake 
+- ```cmake -B build```
+
+3. To build the project (compiling and creating the executable file)   
+- ```cmake --build build ```
+
+4. To move freud.exe from the build directory to the root directory 
+- ```cmake --install build```
+
+5. To test your program
+- ```./freud.exe -f images/input/image.jpeg -c helloworld```
 
 ## 4-2 Install with VS Code CMAKE extension interface
-- If it doesn't start automatically: Open command palette (CTRL + SHIFT + P) and type CMake and choose : "CMake: Configure"
-- Choose : GCC 4.6.0 [...]
+
+
+- Open command palette (CTRL + SHIFT + P) and type CMake and choose : "CMake: Configure"
+- Choose : GCC 13.2.0 [...] (or another version of GCC)
 - Build your project: click on "Build" button of the bottom blue bar (see bellow)
 
 <img src="https://user-images.githubusercontent.com/16139930/171380204-6b37b499-0878-4a2d-ac0e-2b320faeed09.PNG" width="500px" />
